@@ -1,0 +1,1 @@
+# hides_fullscreen_toast
